@@ -146,6 +146,6 @@ wikistash config customPrompt "Always cite the podcast this concept appeared in"
 | `autoBacklink` | `true` | Auto-insert backlinks after compile |
 | `customPrompt` | _(empty)_ | Persistent instruction appended to all LLM prompts |
 
-## Credits and license
+## License
 
-Maintained by Oyugi Mourice. Based on wikimind by Sahil David. Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache-2.0, see [LICENSE](LICENSE).
