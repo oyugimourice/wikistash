@@ -29,7 +29,8 @@ wikistash init my-research  # Create and initialise a new subdirectory
 ```
 
 **Creates:**
-```
+
+```sh
 .wikistash/config.json   # Project settings
 .wikistash/state.json    # Ingest and compile state
 raw/                    # Drop your source files here
@@ -67,7 +68,7 @@ wikistash compile --prompt "Only extract AI concepts"   # Override custom prompt
 ```
 
 | Option | Description |
-|--------|-------------|
+| -------- | ------------- |
 | `--full` | Reprocess all ingested sources, not just changed ones |
 | `--dry-run` | Show what would be created/updated without writing files |
 | `--prompt <text>` | One-off instruction appended to the system prompt |
@@ -87,7 +88,7 @@ wikistash query                                          # Interactive REPL mode
 ```
 
 | Option | Description |
-|--------|-------------|
+| -------- | ------------- |
 | `--save` | Save the answer as a markdown file in `queries/` |
 | `--promote` | Save the answer directly to `wiki/concepts/` as a new article |
 | `--prompt <text>` | One-off instruction appended to the system prompt |
@@ -106,6 +107,7 @@ wikistash lint --prompt "Focus on contradictions only"
 ```
 
 **Structural checks:**
+
 - Broken `[[wikilinks]]` (with fixability detection)
 - Orphaned articles (zero incoming links)
 - Stale sources (modified since last compile)
@@ -113,6 +115,7 @@ wikistash lint --prompt "Focus on contradictions only"
 - Missing frontmatter fields (`title`, `sources`, `related`)
 
 **LLM analysis:**
+
 - Contradictions between articles
 - Concept gaps (mentioned but no page exists)
 - Weak articles
@@ -120,7 +123,7 @@ wikistash lint --prompt "Focus on contradictions only"
 - Suggested new articles
 
 | Option | Description |
-|--------|-------------|
+| -------- | ------------- |
 | `--structural` | Run structural checks only, skip LLM |
 | `--fix` | Auto-fix broken links and insert missing connections |
 | `--prompt <text>` | One-off instruction appended to the system prompt |
@@ -139,7 +142,7 @@ wikistash config customPrompt "Always cite the podcast this concept appeared in"
 ```
 
 | Key | Default | Description |
-|-----|---------|-------------|
+| ----- | --------- | ------------- |
 | `model` | `claude-sonnet-5-6` | Claude model to use |
 | `maxTokensPerChunk` | `80000` | Max tokens per source chunk |
 | `outputFormat` | `obsidian` | Output format (`obsidian` or `standard`) |
